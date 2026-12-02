@@ -4,7 +4,7 @@ The [Chromium Embedded Framework](https://github.com/chromiumembedded/cef/) (CEF
 
 * Project Page - https://github.com/chromiumembedded/cef-project
 * Tutorial - https://chromiumembedded.github.io/cef/tutorial
-* Support Forum - http://www.magpcss.org/ceforum/
+* Questions - https://github.com/chromiumembedded/cef/issues/new?template=question.md
 
 # Setup
 
@@ -180,4 +180,4 @@ Here are some activities you might want to try next to gain a better understandi
 
 # Support and Contributions
 
-If you have any questions about CEF or cef-project please ask on the [CEF Forum](http://www.magpcss.org/ceforum/). If you would like to make contributions please see the "Helping Out" section of the [CEF Main Page](https://github.com/chromiumembedded/cef/).
+If you have any questions about CEF or cef-project please use the [question issue template](https://github.com/chromiumembedded/cef/issues/new?template=question.md). If you would like to make contributions please see the "Helping Out" section of the [CEF Main Page](https://github.com/chromiumembedded/cef/).

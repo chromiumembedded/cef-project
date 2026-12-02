@@ -27,8 +27,8 @@ def _print(label, data, pos, msg):
   line = data_to_pos.count('\n')
   pos_in_line = (pos - data_to_pos.rfind('\n') - 1) if line > 0 else pos
 
-  _set_last_error('ERROR: %s: %s at line %d:%d' % (label, msg, line + 1,
-                                                   pos_in_line + 1))
+  _set_last_error('ERROR: %s: %s at line %d:%d' %
+                  (label, msg, line + 1, pos_in_line + 1))
   if not QUIET:
     print(LAST_ERROR)
 
@@ -103,19 +103,21 @@ if __name__ == "__main__":
   # Variable substitution
   assert (bazel_substitute('foo${choo}bar', {'choo': 'blah'}) == 'fooblahbar')
   assert (bazel_last_error() == None)
-  assert (bazel_substitute('${ah}${choo}bar${ba}',
-                           {'ah': 'foo',
-                            'choo': 5,
-                            'ba': ''}) == 'foo5bar')
+  assert (bazel_substitute('${ah}${choo}bar${ba}', {
+      'ah': 'foo',
+      'choo': 5,
+      'ba': ''
+  }) == 'foo5bar')
   assert (bazel_last_error() == None)
 
   # Custom variable delimiters.
-  assert (bazel_substitute(
-      '$$ah$$$$choo$$bar$$ba$$', {'ah': 'foo',
-                                  'choo': 5,
-                                  'ba': ''},
-      var_delim_start='$$',
-      var_delim_end='$$') == 'foo5bar')
+  assert (bazel_substitute('$$ah$$$$choo$$bar$$ba$$', {
+      'ah': 'foo',
+      'choo': 5,
+      'ba': ''
+  },
+                           var_delim_start='$$',
+                           var_delim_end='$$') == 'foo5bar')
   assert (bazel_last_error() == None)
 
   print('Tests passed!')

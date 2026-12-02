@@ -99,10 +99,13 @@ if __name__ != "__main__":
 
 # Parse command-line options.
 parser = OptionParser()
-parser.add_option(
-    '--version', dest='version', help='CEF version to download [required].')
-parser.add_option(
-    '--channel', dest='channel', help='CEF channel to download.', default='')
+parser.add_option('--version',
+                  dest='version',
+                  help='CEF version to download [required].')
+parser.add_option('--channel',
+                  dest='channel',
+                  help='CEF channel to download.',
+                  default='')
 parser.add_option('--url', dest='url',
                   help='CEF download URL. If not specified the default URL '+\
                        'will be used.',

@@ -173,19 +173,16 @@ if __name__ != "__main__":
 
 # Parse command-line options.
 parser = OptionParser()
-parser.add_option(
-    '--arch',
-    dest='arch',
-    help='CEF target architecture.',
-    default=get_host_arch())
-parser.add_option(
-    '--test-host-os',
-    dest='testhostos',
-    help='Override the host OS for testing.')
-parser.add_option(
-    '--test-host-arch',
-    dest='testhostarch',
-    help='Override the host architecture for testing.')
+parser.add_option('--arch',
+                  dest='arch',
+                  help='CEF target architecture.',
+                  default=get_host_arch())
+parser.add_option('--test-host-os',
+                  dest='testhostos',
+                  help='Override the host OS for testing.')
+parser.add_option('--test-host-arch',
+                  dest='testhostarch',
+                  help='Override the host architecture for testing.')
 (options, args) = parser.parse_args()
 
 # Overrides for testing.
@@ -227,8 +224,8 @@ else:
 print("\n" + get_config_desc(selected=platform))
 
 cmds = get_cmds(selected=platform)
-print("NOW RUN:\n%% bazel build %s%s[target]\n" % (" ".join(cmds), ' '
-                                                   if len(cmds) > 0 else ''))
+print("NOW RUN:\n%% bazel build %s%s[target]\n" %
+      (" ".join(cmds), ' ' if len(cmds) > 0 else ''))
 
 warnings = get_warnings(selected=platform)
 if len(warnings) > 0:

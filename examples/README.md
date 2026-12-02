@@ -11,6 +11,7 @@ This directory contains example applications that demonstrate specific aspects o
 ## Implementation Overview
 
 Each target directory contains a README.md file that provides an implementation overview.
+For changes to examples or shared code, follow the [contribution guidance](../CONTRIBUTING.md) and [testing guide](../docs/testing.md).
 
 ## Configuration
 

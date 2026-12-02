@@ -5,6 +5,7 @@ The [Chromium Embedded Framework](https://github.com/chromiumembedded/cef/) (CEF
 * Project Page - https://github.com/chromiumembedded/cef-project
 * Tutorial - https://chromiumembedded.github.io/cef/tutorial
 * Questions - https://github.com/chromiumembedded/cef/issues/new?template=question.md
+* [Contributor Guides](docs/README.md) - Contribution standards, AI policy, planning, review and testing.
 
 # Setup
 
@@ -152,6 +153,7 @@ Here are some activities you might want to try next to gain a better understandi
 
 1\. Update the CEF version used to build your local copy of cef-project:
 
+* Follow the [CEF update guide](docs/cef-update.md) when preparing a repository update, including both build-system pins, compatibility changes and validation.
 * Visit the [Spotify automated builder](https://cef-builds.spotifycdn.com/index.html) page to see what CEF versions are available.
 * Using CMake:
     * Change the "CEF_VERSION" value near the top of the [top-level CMakeLists.txt file](https://github.com/chromiumembedded/cef-project/blob/master/CMakeLists.txt).
@@ -180,4 +182,4 @@ Here are some activities you might want to try next to gain a better understandi
 
 # Support and Contributions
 
-If you have any questions about CEF or cef-project please use the [question issue template](https://github.com/chromiumembedded/cef/issues/new?template=question.md). If you would like to make contributions please see the "Helping Out" section of the [CEF Main Page](https://github.com/chromiumembedded/cef/).
+If you have any questions about CEF or cef-project please use the [question issue template](https://github.com/chromiumembedded/cef/issues/new?template=question.md). To contribute, start with [CONTRIBUTING.md](CONTRIBUTING.md) and the [AI policy](AI_POLICY.md). See the [contributor guides](docs/README.md) for planning, review and validation, and the "Helping Out" section of the [CEF Main Page](https://github.com/chromiumembedded/cef/) for other ways to help.

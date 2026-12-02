@@ -44,6 +44,8 @@ tags
 Thumbs.db
 # CEF build directory
 /build
+# Task-local plans, logs and review records
+/tmp/
 # CEF download directory
 /third_party/cef/
 # clang-format downloads

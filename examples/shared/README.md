@@ -34,7 +34,7 @@ To add a new example executable target:
  4. Add the new directory name to the "Example executable targets" section at the end of the [examples CMakeLists.txt configuration](../CMakeLists.txt).
  5. Add a description and link to the example in the [examples README.md](../README.md) file.
  6. Run the `cmake` command as described in the top-level [README.md](../../README.md) file to regenerate the project files. Verify that the new example builds and runs as expected.
- 7. If you would like to upstream your changes create a [Pull Request](https://chromiumembedded.github.io/cef/contributing_with_git#working-with-pull-requests).
+ 7. Follow the [contribution guidance](../../CONTRIBUTING.md) and [testing guide](../../docs/testing.md), then create a [Pull Request](https://chromiumembedded.github.io/cef/contributing_with_git#working-with-pull-requests).
 
 ## Setup and Build
 

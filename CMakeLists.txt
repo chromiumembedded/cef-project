@@ -22,7 +22,7 @@ set_property(GLOBAL PROPERTY USE_FOLDERS ON)
 #
 
 # Specify the CEF distribution version.
-set(CEF_VERSION "144.0.6+g5f7e671+chromium-144.0.7559.59")
+set(CEF_VERSION "158.0.6+g23f1736+chromium-158.0.8127.89")
 set(CEF_CHANNEL "")
 
 # Determine the platform.
@@ -147,6 +147,7 @@ add_subdirectory(${CEF_LIBCEF_DLL_WRAPPER_PATH} libcef_dll_wrapper)
 # Include CEF's test application targets (executes <target>/CMakeLists.txt).
 add_subdirectory(${CEF_ROOT}/tests/cefclient)
 add_subdirectory(${CEF_ROOT}/tests/cefsimple)
+add_subdirectory(${CEF_ROOT}/tests/gmock)
 add_subdirectory(${CEF_ROOT}/tests/gtest)
 add_subdirectory(${CEF_ROOT}/tests/ceftests)
 
